@@ -18,4 +18,4 @@ Finally, you will see how to use our robot system to run your codes and test you
 
 ___
 
-Next topic: [Basic Linux Commands](https://github.com/jardeldyonisio/butia_learning/wiki/%5BEN%5D---Basic-Linux-Commands)
+Next topic: [Basic Linux Commands](https://github.com/butia-bots/butia_learning/wiki/%5BEN%5D-Basic-Linux-Commands)
