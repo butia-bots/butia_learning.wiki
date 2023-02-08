@@ -11,5 +11,5 @@ Welcome to the butia_learning wiki!
 
 Bem vindo a wiki do butia_learning!
 
-- [Introdução ao Ambiente de Desenvolvimento para Robótica;](https://github.com/jardeldyonisio/butia_learning/wiki/Introdu%C3%A7%C3%A3o-ao-Ambiente-de-Desenvolvimento-para-Rob%C3%B3tica)
-- [Comandos básicos do Linux.](https://github.com/jardeldyonisio/butia_learning/wiki/Comandos-B%C3%A1sicos-do-Linux)
+- [Introdução ao Ambiente de Desenvolvimento para Robótica;](https://github.com/butia-bots/butia_learning/wiki/%5BPT-BR%5D-Introdu%C3%A7%C3%A3o-ao-Ambiente-de-Desenvolvimento-para-Rob%C3%B3tica)
+- [Comandos básicos do Linux.](https://github.com/butia-bots/butia_learning/wiki/%5BPT-BR%5D-Comandos-B%C3%A1sicos-do-Linux)
