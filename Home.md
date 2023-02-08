@@ -2,8 +2,8 @@
 
 Welcome to the butia_learning wiki!
 
-- [Introduction to the Robotics Development Environment;](https://github.com/jardeldyonisio/butia_learning/wiki/%5BEN%5D---Introduction-to-the-Robotics-Development-Environment)
-- [Basic Linux Commands;](https://github.com/jardeldyonisio/butia_learning/wiki/%5BEN%5D---Basic-Linux-Commands)
+- [Introduction to the Robotics Development Environment;](https://github.com/butia-bots/butia_learning/wiki/%5BEN%5D-Introduction-to-the-Robotics-Development-Environment)
+- [Basic Linux Commands;](https://github.com/butia-bots/butia_learning/wiki/%5BEN%5D-Basic-Linux-Commands)
 - [Butia Speech Package;](https://github.com/butia-bots/butia_speech)
 - [Butia Quiz Package.](https://github.com/butia-bots/butia_quiz)
 
