@@ -1,6 +1,6 @@
 ## English version
 
-Welcome to the butia_learning wiki!
+Welcome to butia_learning wiki!
 
 ### Topics
 
