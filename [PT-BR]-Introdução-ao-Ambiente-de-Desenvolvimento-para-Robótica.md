@@ -20,4 +20,4 @@ Sistema do nosso robô.
 
 Por fim, você verá como usar o sistema do nosso robô para executar seus códigos e testar suas aplicações. Isso incluirá a instalação do software necessário, a configuração do ambiente e a execução de aplicações ROS. Alguns do repostiórios disponíveis na organização podem ser testados sem a necessidade do robô.
 
-[Próximo tópico](https://github.com/jardeldyonisio/butia_learning/wiki/Comandos-B%C3%A1sicos-do-Linux)
+[Próximo tópico](https://github.com/butia-bots/butia_learning/wiki/%5BPT-BR%5D-Comandos-B%C3%A1sicos-do-Linux)
