@@ -1,6 +1,6 @@
-Para iniciar é necessário ter o sistema operacional Linux no seu computador, para facilitar o processo de instalação criamos alguns scripts para realizar a instalação dos pacotes e dependencias. Uma das ferramentas mais importantes que vamos usar é o ROS, precisamos primeiramente instalar o curl para executar o script que instala o ROS Noetic em sua máquina, caso ainda não tenha.
+## ROS (Robot Operating System)
 
-Abra o terminal usando as teclas CTRL + ALT + T e cole o comando abaixo:
+Para começar, é necessário ter o sistema operacional Linux instalado em seu computador. Para facilitar o processo de instalação, criamos alguns scripts que ajudam a instalar os pacotes e dependências necessárias. Uma das ferramentas mais importantes que usaremos é o ROS. Para instalá-lo, primeiro você precisa instalar o curl, que é usado para executar o script de instalação do ROS Noetic em sua máquina, caso ainda não tenha instalado. Para fazer isso, abra o terminal usando as teclas CTRL + ALT + T e cole o seguinte comando:
 
 ```
 sudo apt install curl
@@ -10,4 +10,4 @@ Depois de instalar o curl, execute o comando abaixo no seu terminal
 ```
 sh -c "$(curl -fsSL https://gist.github.com/jardeldyonisio/a501a3e7fc88111c92fc63f8c465ef15/raw/install_ros_noetic.h)"
 ```
-Caso você queira fazer a instalação manualmente pelo tutorial oficial do ROS [clique aqui](http://wiki.ros.org/noetic/Installation/Ubuntu)
+Caso você queira fazer a instalação manualmente pelo tutorial oficial do ROS [clique aqui](http://wiki.ros.org/noetic/Installation/Ubuntu).
