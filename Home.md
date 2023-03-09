@@ -24,7 +24,7 @@ Bem vindo a wiki do butia_learning!
 
 ### Tutoriais
 
-- [Preparar ambiente de simulação]()
+- [Instalações importantes](https://github.com/butia-bots/butia_learning/wiki/Instala%C3%A7%C3%B5es-importantes)
 - [Reconhecimento de objetos com RoboFlow, CVAT e Yolo;](https://youtu.be/2DjFpyn6S8Q?)
 - [Detecção de Pessoas (ButiaBots).](https://www.youtube.com/watch?v=vyrDsGSwL9w)
 
