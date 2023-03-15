@@ -2,15 +2,12 @@
 
 Welcome to butia_learning wiki!
 
-### Topics
+### Tutorials
 
 - [Introduction to the Robotics Development Environment;](https://github.com/butia-bots/butia_learning/wiki/%5BEN%5D-Introduction-to-the-Robotics-Development-Environment)
 - [Basic Linux Commands;](https://github.com/butia-bots/butia_learning/wiki/%5BEN%5D-Basic-Linux-Commands)
 - [Butia Speech Package;](https://github.com/butia-bots/butia_speech)
 - [Butia Quiz Package.](https://github.com/butia-bots/butia_quiz)
-
-### Tutorials
-
 - [Object Recognition with RoboFlow, CVAT and Yolo (English subtitles).](https://youtu.be/2DjFpyn6S8Q?t=1)
 
 ## Versão em português
