@@ -11,9 +11,9 @@ Github é uma plataforma de controle de versão e hospedagem de código. Vamos u
 ### Trello
 Trello é uma ferramenta de gerenciamento de projetos. Vamos usar o Trello para planejar, organizar e acompanhar o progresso do nosso projeto. Além disso, o Trello nos ajudará a seguir as tarefas e prioridades de cada membro da equipe.
 
-### ROS1 e ROS2
+### ROS
 
-ROS1 (Robot Operating System) e ROS2 são sistemas operacionais para robôs. Vamos usar o ROS1 e o ROS2 para criar e executar aplicações em nosso robô, incluindo a publicação e inscrição em tópicos, a execução de nodos e a integração de sensores e atuadores.
+ROS (Robot Operating System) é um sistema operacional para robôs. Vamos usar o ROS para criar e executar aplicações em nosso robô, incluindo a publicação e inscrição em tópicos, a execução de nodos e a integração de sensores e atuadores.
 Sistema do nosso robô.
 
 ### Sistema do nosso robô
