@@ -7,7 +7,6 @@ Sistema operacional de código aberto que tem se tornado uma escolha popular na 
 ### Github
 Github é uma plataforma de controle de versão e hospedagem de código. Vamos usar o Github para armazenar e compartilhar todo o código relacionado ao nosso robô. Além disso, usaremos o Github para colaborar com outras pessoas na equipe e acompanhar o progresso do projeto.
 
-
 ### Trello
 Trello é uma ferramenta de gerenciamento de projetos. Vamos usar o Trello para planejar, organizar e acompanhar o progresso do nosso projeto. Além disso, o Trello nos ajudará a seguir as tarefas e prioridades de cada membro da equipe.
 
@@ -20,4 +19,6 @@ Sistema do nosso robô.
 
 Por fim, você verá como usar o sistema do nosso robô para executar seus códigos e testar suas aplicações. Isso incluirá a instalação do software necessário, a configuração do ambiente e a execução de aplicações ROS. Alguns do repostiórios disponíveis na organização podem ser testados sem a necessidade do robô.
 
-[Próximo tópico](https://github.com/butia-bots/butia_learning/wiki/%5BPT-BR%5D-Comandos-B%C3%A1sicos-do-Linux)
+***
+
+[Confira comandos básicos no terminal linux](https://github.com/butia-bots/butia_learning/wiki/Comandos-B%C3%A1sicos-do-Linux)
