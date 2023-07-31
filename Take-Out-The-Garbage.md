@@ -50,3 +50,6 @@ O líder da equipe pode solicitar para colocar uma tampa em uma ou ambas as lixe
 - Derrubar a lixeira ou rasgar a sacola = 2x-100
 - Receber a sacola por entrega manual = 2x-500
 
+### Implementação
+
+Para conferir mais informações sobre a prova, clique aqui.
