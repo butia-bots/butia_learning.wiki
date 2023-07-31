@@ -11,3 +11,4 @@
 - [Manipulation and Object Recognition](https://github.com/butia-bots/butia_learning/wiki/Manipulation-and-Object-Recognition)
 - [Carry my Luggage](https://github.com/butia-bots/butia_learning/wiki/Carry-my-Luggage)
 - [Navigate and Follow me](https://github.com/butia-bots/butia_learning/wiki/Navigate-and-Follow-me)
+- [Take out the Garbage](https://github.com/butia-bots/butia_learning/wiki/Take-Out-The-Garbage)
