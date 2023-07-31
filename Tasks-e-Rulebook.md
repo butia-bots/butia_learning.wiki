@@ -8,5 +8,6 @@
 
 ## Tasks:
 
+- [Manipulation and Object Recognition](https://github.com/butia-bots/butia_learning/wiki/Manipulation-and-Object-Recognition)
 - [Carry my Luggage](https://github.com/butia-bots/butia_learning/wiki/Carry-my-Luggage)
 - [Navigate and Follow me](https://github.com/butia-bots/butia_learning/wiki/Navigate-and-Follow-me)
