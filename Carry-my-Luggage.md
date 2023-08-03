@@ -52,4 +52,4 @@ Joining and staying in the queue on the way to the arena 300
 
 ### Implementação
 
-Para conferir mais informações sobre a prova, [clique aqui](https://github.com/butia-bots/butia_behavior/tree/imp/carry_luggage/nodes/tasks/carry_luggage).
+Para conferir mais informações sobre a prova, [clique aqui](https://github.com/butia-bots/butia_behavior/tree/master/nodes/carry_my_luggage).
