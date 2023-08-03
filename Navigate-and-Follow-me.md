@@ -36,3 +36,5 @@ Podem ser colocados objetos no trajeto do robô.
 - Seguir o operador = 400
 - Chegar no terceiro waypoint = 150
 - Sair da arena = 25
+
+Para conferir mais informações sobre a prova, [clique aqui](https://github.com/butia-bots/butia_behavior/tree/master/nodes/navigate_and_follow_me).
