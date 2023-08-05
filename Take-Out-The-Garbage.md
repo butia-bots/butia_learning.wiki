@@ -52,4 +52,4 @@ O líder da equipe pode solicitar para colocar uma tampa em uma ou ambas as lixe
 
 ### Implementação
 
-Para conferir mais informações sobre a prova, clique aqui.
+Para conferir mais informações sobre a prova, [clique aqui](https://github.com/butia-bots/butia_behavior/blob/master/nodes/take_out_the_garbage/README.md).
