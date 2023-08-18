@@ -57,4 +57,4 @@ O líder da equipe pode solicitar para retirar a tampa de uma ou ambas as lixeir
 
 ### Implementação
 
-Para conferir mais informações sobre a prova, [clique aqui](https://github.com/butia-bots/butia_behavior/blob/master/nodes/take_out_the_garbage/README.md).
+Para conferir mais informações sobre a prova, [clique aqui](https://github.com/butia-bots/butia_behavior/blob/imp/take_out_the_garbage/nodes/take_out_the_garbage/README.md).
