@@ -12,3 +12,4 @@
 - [Carry my Luggage](https://github.com/butia-bots/butia_learning/wiki/Carry-my-Luggage)
 - [Navigate and Follow me](https://github.com/butia-bots/butia_learning/wiki/Navigate-and-Follow-me)
 - [Take out the Garbage](https://github.com/butia-bots/butia_learning/wiki/Take-Out-The-Garbage)
+- [Clean the Table](https://github.com/butia-bots/butia_learning/wiki/Clean-the-Table)
