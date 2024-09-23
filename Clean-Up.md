@@ -61,3 +61,21 @@ A equipe deve definir:
 
 **Total Score: 2000**
 
+# Estados e maquinas relacionados a prova 
+
+### GetRoomByPrompt
+> Recebe via userdata ('room_name') o nome do comodo para recuperar a sua posicao do arquivo de configuracao e adiciona a posicao recuperada em 'room'.
+* Input Keys:
+     - 'room_name'
+* Output Key
+     - 'room'
+
+### CheckPoseInsideRoom
+> Dada uma pose e um comodo, informados via userdata ('pose', 'room'), verifica se a pose esta contida dentro do comodo. Deve ser usado preferencialmente apos a deteccao de um obj.
+* Input Keys:
+     - 'pose'
+     - 'room'
+* Output Keys:
+     - NONE
+
+
