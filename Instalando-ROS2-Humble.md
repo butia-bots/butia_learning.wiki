@@ -109,17 +109,14 @@ Faça a build do workspace:
 colcon build
 ```
 
-Em um novo terminal, faça:
+Depois em um novo terminal, faça:
 ```
 source /opt/ros/humble/setup.bash
 ```
 
-Então, vá para o root do diretório
+Então, vá para o root do diretório e crie um source de overlay local:
 ```
 cd ~/fbot_ws
-```
-E crie um source de overlay local
-```
 source install/local_setup.bash
 ```
 
