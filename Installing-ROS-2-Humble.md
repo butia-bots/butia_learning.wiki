@@ -132,4 +132,4 @@ If more information is needed, you can consult the ROS documentation at:
 
 Or continue Installing Gazebo to run simulations at:
 
-[Installing Gazebo]()
+[Installing Gazebo](https://github.com/butia-bots/butia_learning/wiki/Installing-Gazebo-Fortress-Ignition-for-ROS-2-Humble)
