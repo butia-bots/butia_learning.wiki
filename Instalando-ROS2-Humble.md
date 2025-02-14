@@ -124,7 +124,7 @@ Para entender melhor o funcionamento dos diferentes tipos de source (overlay/und
 
 
 # Mais informações
-Caso seja necessário mais informações é possível consultar a documentação do ros em:
+Caso seja necessário mais informações é possível consultar a documentação do ROS em:
 
 [Instalação](https://docs.ros.org/en/humble/Installation.html)
 
