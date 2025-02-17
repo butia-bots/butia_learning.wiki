@@ -68,6 +68,13 @@ By now you should see the data from the lidar in Rviz2:
 
 ![image](https://github.com/user-attachments/assets/5784720f-d31c-4cf0-a5ef-434a7f3f0817)
 
+# More information
+If more information is needed, you can consult the ROS documentation at:
+
+[Installing Gazebo with ROS](https://gazebosim.org/docs/latest/ros_installation/)
+
+[Configuring Gazebo with ROS 2 Humble](https://docs.ros.org/en/humble/Tutorials/Advanced/Simulators/Gazebo/Simulation-Gazebo.html)
+
 
 
 
