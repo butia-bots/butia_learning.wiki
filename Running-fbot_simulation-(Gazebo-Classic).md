@@ -1,11 +1,16 @@
 # Installation
 To set up the Gazebo Simulation follow these steps:
 
-First, make sure you have [installed ROS2 Humble](https://github.com/butia-bots/butia_learning/wiki/Installing-ROS-2-Humble) and proceed to install Gazebo using:
+First, make sure you have [installed ROS2 Humble](https://github.com/butia-bots/butia_learning/wiki/Installing-ROS-2-Humble) and have a fbot_ws directory with /src, then proceed to install Gazebo using:
 ```
 sudo apt update 
 sudo apt upgrade
 sudo apt install gazebo11 
+```   
+
+```
+# If sudo apt install gazebo11 fails, try using:
+sudo apt install gazebo
 ```   
      
 Navigate into the fbot_ws/src directory, then clone the necessary git repositories:
@@ -26,7 +31,7 @@ cd fbot_manipulator
 git checkout feature/boris-gazebo
 cd ..
 cd fbot_navigation
-git checkout featute/navigation-with-slam
+git checkout feature/navigation-with-slam
 cd ...
 ```
 
@@ -41,7 +46,7 @@ sudo apt install ros-humble-moveit-visual-tools
 
 Initialize rosdep inside your workspace, update it to fetch the latest package information and install the required ROS package dependencies:
 ```
-#If you don't have rosdep installed, use:
+#In case you don't have rosdep installed, use:
 sudo apt-get install python3-rosdep
 ```
 
@@ -53,7 +58,7 @@ rosdep install -i --from-path src --rosdistro humble -y
 
 Once the dependencies are installed, proceed with building and sourcing the workspace:
 ```
-#If you don't have colcon installed, use:
+#In case you don't have colcon installed, use:
 sudo apt install python3-colcon-common-extensions
 ```
 
@@ -61,6 +66,7 @@ sudo apt install python3-colcon-common-extensions
 colcon build
 source install/local_setup.zsh
 source /opt/ros/humble/setup.zsh
+source /usr/share/gazebo/setup.sh
 ```
 
 # Running the simulation
