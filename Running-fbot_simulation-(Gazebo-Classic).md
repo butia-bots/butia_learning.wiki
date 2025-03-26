@@ -67,6 +67,7 @@ colcon build
 source install/local_setup.zsh
 source /opt/ros/humble/setup.zsh
 source /usr/share/gazebo/setup.sh
+export LC_NUMERIC="en_US.UTF-8"
 ```
 
 # Running the simulation
