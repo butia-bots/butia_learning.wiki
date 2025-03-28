@@ -5,7 +5,7 @@ First, make sure you have [installed ROS2 Humble](https://github.com/butia-bots/
 ```
 sudo apt update 
 sudo apt upgrade
-sudo apt install gazebo11 
+sudo apt install gazebo11
 ```   
 
 ```
@@ -45,24 +45,26 @@ sudo apt install ros-humble-moveit-visual-tools
 ```
 
 Initialize rosdep inside your workspace, update it to fetch the latest package information and install the required ROS package dependencies:
-```
-#In case you don't have rosdep installed, use:
-sudo apt-get install python3-rosdep
-```
 
 ```
+sudo apt-get install python3-rosdep
 sudo rosdep init 
 rosdep update
 rosdep install -i --from-path src --rosdistro humble -y
 ```
 
-Once the dependencies are installed, proceed with building and sourcing the workspace:
-```
-#In case you don't have colcon installed, use:
-sudo apt install python3-colcon-common-extensions
-```
+Besides that, follow the installation procedure of the x-series arm [documentation](https://docs.trossenrobotics.com/interbotix_xsarms_docs/ros_interface/ros2/software_setup.html) to ensure that the arm acts as intended in the simulation:
 
 ```
+curl 'https://raw.githubusercontent.com/Interbotix/interbotix_ros_manipulators/main/interbotix_ros_xsarms/install/amd64/xsarm_amd64_install.sh' > xsarm_amd64_install.sh
+chmod +x xsarm_amd64_install.sh
+./xsarm_amd64_install.sh -d humble
+```
+
+Once the dependencies are installed, proceed with building and sourcing the workspace:
+
+```
+sudo apt install python3-colcon-common-extensions
 colcon build
 source install/local_setup.zsh
 source /opt/ros/humble/setup.zsh
