@@ -18,7 +18,7 @@ This page will give a brief overview of every ROS2 Package utilized by our team.
 
 **[fbot_world:](https://github.com/fbotathome/fbot_world)** is a ROS 2 package for managing poses in world map scenarios. It allows loading and saving poses for reuse across different robotic applications. It was designed for the RoboCup@Home and the robot BORIS competition but is adaptable to various robotics scenarios.
 
-**[fbot_bringup:](https://github.com/fbotathome/fbot_bringup)**
+**[fbot_bringup:](https://github.com/fbotathome/fbot_bringup)** contains the main launch files responsible for launching all the different nodes from the different robot packages.
 
 **[fbot_manipulator:](https://github.com/fbotathome/fbot_manipulator)** contains all the necessary packages for controlling and performing manipulation tasks with the WX200 manipulator. It includes everything required to interface with, configure, and execute manipulation routines using the WX200 arm, ensuring full compatibility with the Interbotix framework.
 
